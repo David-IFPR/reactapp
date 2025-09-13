@@ -158,7 +158,7 @@ const QuizForm = () => {
   };
 
   const handleQuit = () => {
-    navigate("/Home/Disciplinas/Desenvolvimento_web/desistiu", {
+    navigate("/Home/Disciplinas/Desenvolvimento_Web/desistiu", {
       state: { nomeQuiz: "Des. Web II - Básico" }
     });
   };

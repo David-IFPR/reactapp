@@ -1,21 +1,21 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
-import Home from './pages/Autenticação/Home';
-import Criar_Conta from './pages/Autenticação/Criar_Conta';
-import Erro404 from './pages/Autenticação/Erro404';
-import Esqueceu_senha from './pages/Autenticação/Esqueceu_senha';
-import VerificacaoCodigo from './pages/Autenticação/Verificacao_recuperacao';
-import AlterarSenha from './pages/Autenticação/alteracao_senha'; 
-import CadastroRealizado from './pages/Autenticação/Tela_cadastrada'; 
+import Home from './pages/Autenticacao/Home';
+import Criar_Conta from './pages/Autenticacao/Criar_Conta';
+import Erro404 from './pages/Autenticacao/Erro404';
+import Esqueceu_senha from './pages/Autenticacao/Esqueceu_senha';
+import VerificacaoCodigo from './pages/Autenticacao/Verificacao_recuperacao';
+import AlterarSenha from './pages/Autenticacao/alteracao_senha'; 
+import CadastroRealizado from './pages/Autenticacao/Tela_cadastrada'; 
 import Tela_inicial from './pages/Home/Tela';
 import Quizzes_tela from './pages/Home/Quizzes';
 import Meus_Certificados from './pages/Home/Certificados';
 //import Ranking_Page from './pages/Home/Ranking';
 import Perfil_Page from './pages/Home/Perfil';
 import QuizInfoPage from './pages/Home/Disciplinas/Desenvolvimento_Web';
-import Quiz_de_Programação from './pages/Home/Disciplinas/Quizzes_de_Programação';
-import QuizForm from './pages/Home/Disciplinas/Desenvolvimento_web/Quiz_Iniciado';
-import DesistenciaQuiz from './pages/Home/Disciplinas/Desenvolvimento_web/desisitiu';
-import Programação_Quiz from './pages/Home/Disciplinas/Quizzes_de_Programacao/Quiz_iniciado';
+import Quiz_de_Programacao from './pages/Home/Disciplinas/Quizzes_de_Programacao';
+import QuizForm from './pages/Home/Disciplinas/Desenvolvimento_Web/Quiz_Iniciado';
+import DesistenciaQuiz from './pages/Home/Disciplinas/Desenvolvimento_Web/desistiu';
+import Programacao_Quiz from './pages/Home/Disciplinas/Quizzes_de_Programacao/Quiz_iniciado';
 import Desistencia_Programacao from './pages/Home/Disciplinas/Quizzes_de_Programacao/desistiu_2';
 
 
@@ -36,14 +36,13 @@ export default function App() {
         <Route path="/Home/Certificados" element={<Meus_Certificados/>} />
         <Route path="/Home/Perfil" element={<Perfil_Page/>} />
         <Route path="/Home/Disciplinas/Desenvolvimento_Web" element={<QuizInfoPage/>} />
-        <Route path="/Home/Disciplinas/Quizzes_de_Programação" element={<Quiz_de_Programação/>} />
+        <Route path="/Home/Disciplinas/Quizzes_de_Programacao" element={<Quiz_de_Programacao/>} />
         <Route path="/Home/Disciplinas/Desenvolvimento_web/Quiz_Iniciado" element={<QuizForm/>} />
         <Route path="/Home/Disciplinas/Desenvolvimento_web/desistiu" element={<DesistenciaQuiz/>} />
-        <Route path="/Home/Disciplinas/Quizzes_de_Programacao/Quiz_iniciado" element={<Programação_Quiz/>} />
+        <Route path="/Home/Disciplinas/Quizzes_de_Programacao/Quiz_iniciado" element={<Programacao_Quiz/>} />
         <Route path="/Home/Disciplinas/Quizzes_de_Programacao/desistiu_2" element={<Desistencia_Programacao/>} />
-
       </Routes>
     </BrowserRouter>
   );
 }
-//<Route path="/Home/Ranking" element={<Ranking_Page/>} /> //desativado (a pensar oque fazer no lugar)
+//<Route path="/Home/Ranking" element={<Ranking_Page/>} /> //desativado (a pensar o que fazer no lugar)
